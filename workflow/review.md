@@ -46,10 +46,38 @@ layer 2, not a substitute for layer 3.
 
 The one exception is a maintainer who asks for a merge directly in the
 active task, which is the maintainer exercising layer 3 rather than an
-agent bypassing it.
+agent bypassing it. That exception still requires green CI on the pull
+request head (see [CI green before any merge](#ci-green-before-any-merge)).
 
 An agent's job ends at "PR is open, CI is green, here is the evidence." It
 does not end at "merged."
+
+## CI green before any merge
+
+No merge is authorized while required CI is red, pending, cancelled, or
+missing on the pull request head. That holds for agents and for humans
+acting through an agent.
+
+An agent must not:
+
+- Merge a pull request.
+- Treat a pull request as mergeable, ready to merge, or approved for
+  merge.
+- Recommend or request merge.
+- Run a merge command, press a merge control, or accept a merge tool
+  suggestion.
+
+until every required check on the current head commit has completed
+successfully. Local green (`scripts/validate.sh` or equivalent) is not a
+substitute for the CI result on that head. A green run on an older commit
+is not a green run on the head.
+
+If the forge cannot enforce required status checks (for example a plan
+limit on private repositories), this rule still binds the agent: the
+absence of forge-side enforcement does not authorize a merge.
+
+When a maintainer asks to merge and CI is not green, the agent refuses,
+reports the failing or unfinished checks, and does not merge.
 
 ## No weakening gates to make CI green
 
@@ -68,8 +96,10 @@ the same PR that needed it to pass.
   anything).
 - For UI changes: visual evidence (screenshots or a recorded pass) attached
   to the PR, not just claimed in the description.
-- CI green before requesting merge. The green check is the merge
-  result with the target branch, and it is a required check. See
+- CI green before requesting or authorizing merge. The green check is
+  on the pull request head (and, when the forge provides it, the merge
+  result with the target branch). Required checks are mandatory. See
+  [CI green before any merge](#ci-green-before-any-merge) and
   [delivery.md](delivery.md#the-pipeline).
 
 ## Evidence, not claims

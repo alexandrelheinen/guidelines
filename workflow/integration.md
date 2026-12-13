@@ -15,11 +15,14 @@ waterfall:
 4. Verify      →  Local validation script; coverage gate; all tests green
 5. Review      →  PR against the spec; CI must pass; visual/behavioral
                    evidence attached where relevant
-6. Merge       →  Human-only: see review.md
+6. Merge       →  Human-only, and only with required CI green: see review.md
 ```
 
 Steps 1, 2, and 5 are human review gates. See
-[Three review gates](#three-review-gates).
+[Three review gates](#three-review-gates). Step 6 also requires every
+required CI check green on the pull request head
+([review.md](review.md#ci-green-before-any-merge)); an agent does not
+authorize merge while those checks are red, pending, or missing.
 
 The "V" shape is the point: level 1 (spec) pairs with level 5 (review
 against that spec), level 2 (architecture/test plan) pairs with level 4
