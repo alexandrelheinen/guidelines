@@ -61,6 +61,59 @@ the `missing_docs` lint in the workspace lint table. See
 [languages/rs.md](../languages/rs.md#documentation) for the full mapping
 and an example.
 
+## Units, scales, and ranges in documentation
+
+The [who_what rule](naming.md#the-who_what-rule-for-physical-and-measured-variables)
+keeps the unit out of the identifier, so the documentation comment carries
+it. Every documented parameter, return value, field, and constant states
+its unit, and a dimensionless or normalized value states its scale and
+valid range instead. The rule applies to every documentation format:
+Doxygen, dartdoc, JSDoc, rustdoc, and Python docstrings.
+
+- A physical quantity names its unit in words or as a symbol after the
+  description: "Timeout in milliseconds.", "Frame width, in pixels.",
+  "Heading, in radians."
+- A normalized or scored value names its scale and range: "Activity
+  estimate in the range [0, 1].", "Confidence as a percentage from 0 to
+  100."
+- A timestamp or duration names its clock and its unit: "Capture time in
+  microseconds since the start of the stream."
+- A coordinate names its frame and normalization: "Horizontal position,
+  normalized to the raw frame width, in the range [0, 1]."
+- An index, count, or identifier with a bound states the bound:
+  "Zero-based channel index, less than the channel count."
+
+```cpp
+/**
+ * @brief Estimates chewing activity from one upright frame.
+ *
+ * @param width Frame width in pixels.
+ * @param height Frame height in pixels.
+ * @param capture_time Capture time in microseconds since the stream start.
+ * @return Activity estimate in the range [0, 1].
+ */
+float estimate_activity(const uint8_t *frame, int width, int height,
+                        int64_t capture_time);
+```
+
+A member documented on its own line follows the same rule:
+
+```cpp
+struct CameraOptions {
+    int width;         ///< Requested frame width in pixels.
+    int height;        ///< Requested frame height in pixels.
+    double frame_rate; /**< Requested frame rate in hertz. */
+};
+```
+
+## Member comments
+
+Document a struct or class member with a trailing documentation comment
+on the member's own line, `///<` or `/**< */`, or with a
+documentation block on the line directly above it. Pick one form per
+file. The trailing form suits short members, and the block above suits a
+member whose description needs more than one line.
+
 ## What never needs a comment
 
 - A test's `describe`/`it` or function name, if it already states the

@@ -9,6 +9,10 @@ versioning follows the scheme in
 
 ### Added
 
+- `style/comments.md`: a cross-language rule requiring the unit, or the
+  scale and valid range, on every documented parameter, return value,
+  field, and constant, and a section on trailing `///<` and
+  `/**< */` member comments. `languages/cpp.md` points at both.
 - `languages/dart.md`: Dart and Flutter coding guideline, covering the
   pinned SDK, `dart format`, `flutter analyze` with documentation lints
   (`public_member_api_docs`, `comment_references`), Dart naming idioms,
