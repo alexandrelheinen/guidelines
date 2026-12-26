@@ -42,6 +42,15 @@ data crossing a serialization boundary) with a runtime schema library
 at runtime, so anything crossing a boundary needs a real check. See
 [style/errors.md](../style/errors.md#validate-at-boundaries-trust-internals).
 
+## Documentation comments
+
+Document every exported function, class, type, and constant with a JSDoc
+block. TypeScript annotations already carry the types, so the comment
+describes meaning, units, scales, valid ranges, and errors instead of
+repeating the signature. The same JSDoc rules as
+[js.md](js.md#documentation-comments) apply, and units follow
+[style/comments.md](../style/comments.md#units-scales-and-ranges-in-documentation).
+
 ## Testing
 
 Co-locate `foo.test.ts` next to `foo.ts` for app-style projects, using

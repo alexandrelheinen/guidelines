@@ -44,3 +44,48 @@ tooling for a static site.
   [style/naming.md](../style/naming.md#intentionally-unused-parameters)).
 - `camelCase` for variables and functions, `PascalCase` for
   classes/components, `UPPER_CASE` for module-level constants.
+
+## Node.js services and edge workers
+
+A backend service or an edge worker (for example a Cloudflare Worker)
+written in plain JavaScript follows the app-style tooling above: ESLint
+with a flat config, Prettier, and lint with `--max-warnings 0`. Beyond
+that:
+
+- Use ES modules (`import`/`export`) and the runtime APIs of the target
+  platform. Keep Node.js built-in modules out of a worker unless the
+  platform documents compatibility for them.
+- Read configuration and secrets from environment bindings or the
+  platform secret store, never from committed source. Validate them at
+  startup, as
+  [style/errors.md](../style/errors.md#validate-at-boundaries-trust-internals)
+  describes.
+- Keep request handlers small: parse and validate the request, call a
+  function that holds the logic, and map the result to a response.
+- Return explicit status codes and a consistent JSON error shape.
+
+## Documentation comments
+
+Document every exported function, class, and module-level constant with a
+JSDoc block. In plain JavaScript, JSDoc types (`@param {string} name`,
+`@returns {Promise<Response>}`) give editors and `tsc --checkJs` the type
+information the language itself lacks. Enable `// @ts-check` at the top
+of a file, or `checkJs` in a `jsconfig.json`, to check those types.
+
+```js
+/**
+ * Creates a session token that expires after the configured lifetime.
+ *
+ * @param {string} accountId Account that owns the session.
+ * @param {number} lifetime Lifetime in seconds.
+ * @returns {Promise<string>} Signed session token.
+ */
+export async function createSession(accountId, lifetime) {
+  // ...
+}
+```
+
+JSDoc comments state units, scales, and valid ranges as
+[style/comments.md](../style/comments.md#units-scales-and-ranges-in-documentation)
+requires, and follow the prose rules in
+[agents/writing.md](../agents/writing.md).

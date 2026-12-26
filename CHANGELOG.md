@@ -19,6 +19,14 @@ versioning follows the scheme in
 
 ### Added
 
+- `languages/sql.md`, `languages/groovy.md`, and
+  `languages/terraform.md`: guidelines for SQL formatting, naming,
+  migrations, and parameterized queries; declarative Jenkins pipelines,
+  shared scripts, and credentials; and Terraform formatting, version
+  pinning, state, and secrets.
+- `languages/js.md`: a section on Node.js services and edge workers, and
+  JSDoc documentation comments with types for plain JavaScript.
+  `languages/ts.md` adds a JSDoc section. The README links the new files.
 - `style/comments.md`: a cross-language rule requiring the unit, or the
   scale and valid range, on every documented parameter, return value,
   field, and constant, and a section on trailing `///<` and

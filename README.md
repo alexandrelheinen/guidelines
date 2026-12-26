@@ -14,7 +14,8 @@ for what changed in each release.
   Test-Driven Development (TDD) workflow standards, plus delivery from a
   merged change to a running system.
 - **Language coding guidelines**: style and convention guides for Python,
-  C++, C, Dart and Flutter, Node.js, Rust, Ruby, and others as needed.
+  C++, C, Dart and Flutter, Node.js, SQL, Groovy, Terraform, Rust, Ruby,
+  and others as needed.
 - **Issue and PR templates**: aligned with the SDD + TDD workflow.
 - **Toolkit arbitration**: which third-party agent packages the family
   installs, and which of these guidelines each one overrides.
@@ -78,7 +79,10 @@ The `languages/` folder holds one file per language, named after its file
 extension rather than its full name (`py.md`, `cpp.md`, `rs.md`, and so
 on), so a project can point directly at the file matching the code it is
 editing. Dart and Flutter live in
-[`languages/dart.md`](languages/dart.md).
+[`languages/dart.md`](languages/dart.md), SQL in
+[`languages/sql.md`](languages/sql.md), Groovy and Jenkins pipelines in
+[`languages/groovy.md`](languages/groovy.md), and Terraform in
+[`languages/terraform.md`](languages/terraform.md), named after the tool.
 
 The `domains/` folder holds practice specific to a problem domain rather
 than to a language: `robotics.md` for software that moves a machine,
