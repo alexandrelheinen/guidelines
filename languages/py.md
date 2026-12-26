@@ -35,6 +35,20 @@ python_version = "3.12"
 shipping at that width: do not reformat an existing 79-column project to
 88 just for consistency's sake.
 
+The minimum tooling for any Python code, including scripts and tooling
+inside a project written mainly in another language, is `black` for
+formatting, `ruff` for linting, and `mypy` in strict mode for type
+checking. CI runs all three and fails on any finding:
+
+```bash
+black --check .
+ruff check .
+mypy --strict .
+```
+
+A project keeps their configuration in `pyproject.toml`, even for a small
+set of scripts.
+
 ## Docstrings
 
 Google-style, required on every public module, class, and function. See

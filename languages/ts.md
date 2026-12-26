@@ -26,6 +26,18 @@ solely for these rules.
 `strict: true` is non-negotiable for new projects: enabling it later, once
 a codebase has grown, is far more painful than starting with it on.
 
+## Minimum tooling
+
+TypeScript projects run the same minimum tooling as
+[js.md](js.md#minimum-tooling), ESLint (with `typescript-eslint`) and
+Prettier, plus the compiler as a type check:
+
+```bash
+npx eslint . --max-warnings 0
+npx prettier --check .
+npx tsc --noEmit
+```
+
 ## The `any` escape hatch
 
 No un-justified `any`. Every use requires a one-line comment explaining
