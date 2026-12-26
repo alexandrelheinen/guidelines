@@ -1,6 +1,6 @@
 # Spec for `<feature name>`
 
-Status: draft | reviewed | implemented
+Status: draft - reviewed - implemented
 
 See [workflow/sdd.md](../workflow/sdd.md) for how this fits into the
 overall process, and [workflow/integration.md](../workflow/integration.md)

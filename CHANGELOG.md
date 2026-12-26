@@ -7,6 +7,16 @@ versioning follows the scheme in
 
 ## [Unreleased]
 
+### Changed
+
+- `agents/writing.md` and `style/naming.md`: the writing rules apply
+  explicitly to code documentation comments; the plain keyboard hyphen is
+  the only separator, with no em dashes, vertical bars, or middle dots;
+  phrasing is positive and direct; titles and headings name their subject
+  and use "what", "when", "how", and "who" sparingly. The writing lint
+  now fails on any em dash, middle dot, or spaced vertical-bar separator
+  in Markdown.
+
 ### Added
 
 - `style/comments.md`: a cross-language rule requiring the unit, or the
