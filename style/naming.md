@@ -90,7 +90,12 @@ behavior it proves.
 
 ## User-facing text
 
-No em dashes in product names, titles, or headings: use `|` for title
-segments (`Freshy | Cooling Map`), a hyphen for compounds, or a comma. This
-is a text-content rule, not a code-naming rule, but it governs the naming of
-user-facing strings the same way the rules above govern identifiers.
+Product names, titles, and headings use the plain keyboard hyphen as the
+separator between segments (`Freshy - Cooling Map`), a hyphen for
+compounds, or a comma. They use no em dashes, no vertical bars, and no
+middle dots as separators. A title names its subject directly, and uses
+"what", "when", "how", and "who" sparingly. This is a text-content rule,
+not a code-naming rule, but it governs the naming of user-facing strings
+the same way the rules above govern identifiers. The same typography
+applies to code documentation comments; see
+[agents/writing.md](../agents/writing.md#typography).

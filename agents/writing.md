@@ -3,8 +3,11 @@
 Cross-project rules for how any English prose should read: articles,
 posts, emails, comments, pull request descriptions, commit bodies,
 reports, README introductions, documentation, and this library's own
-text. Every project in this family follows these rules for any prose it
-produces, whether written by a human or an agent.
+text. Code documentation comments are prose too: Doxygen, dartdoc,
+JSDoc, rustdoc, and docstrings follow every rule on this page, including
+typography, vocabulary, and positive phrasing. Every project in this
+family follows these rules for any prose it produces, whether written by
+a human or an agent.
 
 Long-form content, articles and posts meant to be read start to finish,
 has its own structural rules in [article.md](article.md), which builds on
@@ -44,10 +47,7 @@ and stress position, that make the order visible. Links are in
 
 The same further-reading list covers published work on perplexity and
 burstiness, and the field guides for prose that reads as
-machine-generated. The em dash allowance in [Typography](#typography) is
-the one rule set by precedent in this family. It matches the editorial
-voice already published under the family's most content-heavy project. A
-rule drawn only from the detection research would have banned the mark.
+machine-generated.
 
 ## Fundamental rule
 
@@ -215,15 +215,18 @@ as a self-check are under
 ## Typography
 
 Most of these are mechanical and apply everywhere, including headers,
-titles, and table cells, not only in flowing prose. The em dash rule is
-the one exception, scoped to body prose.
+titles, and table cells, not only in flowing prose.
 
-- **Em dashes, used sparingly, are fine in flowing prose.** An occasional
-  one is fine; a paragraph full of them is not, and a chain of em dashes
-  should never stand in for rewriting a run of short, choppy sentences.
-  Prefer a comma, period, colon, or parentheses as the default. Never use
-  an em dash in a title, heading, or product name (see
+- **Use the plain keyboard hyphen.** The hyphen on the keyboard is the
+  separator in titles, headings, and running text. Write a spaced hyphen
+  (" - ") to join two parts of a title, as in "Freshy - Cooling Map".
+- **No em dashes.** Use a comma, period, colon, parentheses, or a spaced
+  hyphen instead, in body prose as well as in titles, headings, product
+  names, and table cells (see
   [naming.md](../style/naming.md#user-facing-text)).
+- **No vertical bars as separators** in titles, headings, or prose. The
+  vertical bar keeps its place only as Markdown table syntax.
+- **No middle dots** as separators or bullets.
 - **No en dashes.** They read as a typo of a hyphen to most readers and
   earn their place far less often than an em dash does; use a plain
   hyphen or rewrite instead.
@@ -253,6 +256,22 @@ Replace with something specific to the sentence at hand.
 | Metaphors and nouns | tapestry, landscape (as an abstract noun), realm, journey, beacon, labyrinth, symphony, mosaic, cornerstone, testament, paradigm, synergy, ecosystem (outside its literal biological or software-dependency sense), framework (as filler), roadmap, treasure trove, game-changer, powerhouse, plethora, zeitgeist, bastion, odyssey, crossroads, frontier, horizon, catalyst, linchpin, bedrock, backbone (as in "backbone of X"), "deep dive" |
 | Hedges and transitions | furthermore, moreover, additionally, consequently, nevertheless, nonetheless, thus, hence, in essence, in conclusion, in summary, ultimately, "it is worth noting that," generally speaking, arguably, presumably, "while it is true that" |
 | Stock openers and closers | "In today's fast-paced world," "as technology continues to evolve," "whether you are an X or a Y," "let us dive in," "imagine if," "picture this," "in conclusion," "at the end of the day," "looking forward to sharing more" |
+
+## Positive, direct phrasing
+
+State the thing itself. A sentence, heading, or comment describes the
+behavior, value, or rule that holds. "The session stays signed in until
+Logout" names the rule directly. The same applies to code documentation:
+a comment states the meaning of the item it documents.
+
+## Titles and headings
+
+A title or heading names its subject directly, as a noun phrase:
+"Portrait view mockups", "Session lifetime configuration". Use the
+interrogative words "what", "when", "how", and "who" sparingly in
+titles and headings, and prefer the name of the thing over a question
+about it. Avoid the two-sentence heading that joins a claim to a second
+claim.
 
 ## Banned structural patterns
 
@@ -342,13 +361,12 @@ it is exempt from the colon-subtitle and repeated-template bans above,
 which target narrative prose pretending to be a list, not an actual list.
 
 The typography rules (no contractions, no banned vocabulary, straight
-quotes, no en dash) still apply in reference documents, including inside
-table cells and headers, and headers and table cells never take an em
-dash either, the same as a title. So does plain, active-voice sentence
-construction within any introductory paragraph. A one-line description
-next to a bullet term is not narrative prose and does not need to satisfy
-the cadence rules; a three-paragraph introduction to a spec document does,
-including the occasional-em-dash allowance above.
+quotes, no en dash, no em dash) still apply in reference documents,
+including inside table cells and headers. So does plain, active-voice
+sentence construction within any introductory paragraph. A one-line
+description next to a bullet term is not narrative prose and does not
+need to satisfy the cadence rules; a three-paragraph introduction to a
+spec document does.
 
 The argument rule still applies one level up. The heading or the sentence
 above a list states what the items jointly show, and the bullets are the
@@ -371,10 +389,11 @@ a report, or a one-paragraph pull request description:
    sentence.
 3. Scan for every word in [Banned vocabulary](#banned-vocabulary); replace
    each with something specific to this sentence.
-4. Check every header, title, and table cell for an em dash, and check the
-   body for more than an occasional one; check everywhere for en dashes,
-   curly quotes, and the ellipsis character. Replace with plain
-   equivalents.
+4. Check everywhere, including headers, titles, table cells, and code
+   documentation comments, for em dashes, en dashes, vertical-bar
+   separators, middle dots, curly quotes, and the ellipsis character.
+   Replace with plain equivalents, using the keyboard hyphen as the
+   separator.
 5. Scan for English contractions and spell them out in full.
 6. Check for any "not X, but Y" or "it sounds like X, but Y" construction
    and rewrite it as a direct statement.

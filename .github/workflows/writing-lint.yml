@@ -54,7 +54,14 @@ jobs:
             exit 1
           fi
 
-      - name: Report em dash density (informational, not blocking)
+      - name: Check for em dashes, middle dots, and spaced vertical-bar separators
         run: |
-          echo "An occasional em dash in body prose is fine; a paragraph full of them is not."
-          grep -RFc '—' --include='*.md' --exclude-dir=.git . | grep -v ':0$' || echo "None found."
+          set -uo pipefail
+          hits=$(grep -RFn -e '—' -e '·' --include='*.md' --exclude-dir=.git . || true)
+          bars=$(grep -RPn --include='*.md' --exclude-dir=.git '\S \| \S' . | grep -vP ':\s*[0-9]+:\s*\|' || true)
+          if [ -n "$hits$bars" ]; then
+            echo "$hits"
+            echo "$bars"
+            echo "::error::Em dash, middle dot, or vertical-bar separator found. Use the plain keyboard hyphen, see agents/writing.md#typography."
+            exit 1
+          fi

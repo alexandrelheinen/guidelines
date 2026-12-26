@@ -14,6 +14,13 @@ that belongs is the short argument in
 [writing.md](../agents/writing.md#argument), one claim a reader of the
 code cannot see, and the reason that claim holds.
 
+Every comment, including Doxygen, dartdoc, JSDoc, rustdoc, and docstring
+blocks, follows the prose rules in
+[agents/writing.md](../agents/writing.md): US English, the plain keyboard
+hyphen, straight quotes, and positive, direct phrasing. A comment
+describes the code as it is, and leaves issue numbers, dates, and the
+history of earlier versions to the issue tracker and git.
+
 This is the default for Python application code, JS/TS, and Rust, and it
 governs private/internal C++ functions even in projects that require
 Doxygen on public APIs (see below).
