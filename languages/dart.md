@@ -104,7 +104,8 @@ Frame orientForAnalysis(Uint8List pixels, int width, int height, int rotation) {
 Every parameter, field, return value, or constant that carries a physical
 quantity, a normalized value, or a bounded measurement states its unit,
 scale, or valid range in its documentation comment, as
-[style/comments.md](../style/comments.md) requires for every language.
+[style/comments.md](../style/comments.md#units-scales-and-ranges-in-documentation)
+requires for every language.
 Write "in milliseconds", "in pixels", "in degrees", or "in the range
 [0, 1]" rather than leaving the reader to infer it from the call sites.
 

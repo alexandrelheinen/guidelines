@@ -50,8 +50,14 @@ See [style/naming.md](../style/naming.md). C++ specifics:
 
 Doxygen `/** */` blocks mandatory on public headers: see
 [style/comments.md](../style/comments.md#public-api-documentation-is-mandatory-at-librarymodule-boundaries)
-for required tags. Private implementation functions may use brief inline
-comments instead.
+for required tags. Document each struct or class member with a trailing
+`///<` or `/**< */` comment on the member's line, or with a block
+on the line above, as described in
+[style/comments.md](../style/comments.md#member-comments). Every
+documented parameter, return value, field, and constant states its unit,
+scale, or valid range; see
+[style/comments.md](../style/comments.md#units-scales-and-ranges-in-documentation).
+Private implementation functions may use brief inline comments instead.
 
 ## Error handling
 
