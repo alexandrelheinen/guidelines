@@ -9,6 +9,11 @@ versioning follows the scheme in
 
 ### Added
 
+- `languages/dart.md`: Dart and Flutter coding guideline, covering the
+  pinned SDK, `dart format`, `flutter analyze` with documentation lints
+  (`public_member_api_docs`, `comment_references`), Dart naming idioms,
+  `///` dartdoc comments, and units, scales, and ranges in those
+  comments. The README links it.
 - `agents/skills.md`: three layers of agent guidance (standards in this
   library and project docs, stack skills that consume those standards,
   project workflow commands), preference for version-synced official
