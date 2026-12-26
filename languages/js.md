@@ -37,6 +37,20 @@ tooling for a static site.
 - Client-side behavior must degrade gracefully if JS fails to load; the
   content must still be readable without it.
 
+## Minimum tooling
+
+Every JavaScript codebase, including a small service, a worker, or a set
+of scripts, runs ESLint and Prettier as the minimum tooling. CI fails on
+any lint finding or any file Prettier would reformat:
+
+```bash
+npx eslint . --max-warnings 0
+npx prettier --check .
+```
+
+Commit the ESLint flat config and the Prettier configuration beside the
+code, using the settings listed above for app-style projects.
+
 ## Shared, regardless of project type
 
 - Prefix intentionally unused parameters with `_`, enforced via ESLint's

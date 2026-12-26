@@ -47,6 +47,21 @@ No script should print a token, password, or credential to stdout/stderr,
 even for debugging: that output ends up in CI logs, which are often less
 access-controlled than the secret itself.
 
+## Linting
+
+Run `shellcheck` on every shell script as the minimum lint, locally and
+in CI, through the project's validation script:
+
+```bash
+shellcheck scripts/*.sh
+```
+
+Treat every finding as a failure. When a warning is a deliberate choice,
+disable it on that line with a `# shellcheck disable=SCxxxx` directive
+and a short comment giving the reason. Pair `shellcheck` with
+`shfmt -d` (or `shfmt -i 4 -d`) to check formatting where a project
+adopts `shfmt`.
+
 ## Naming
 
 Scripts use `snake_case.sh` or `kebab-case.sh`. Pick one per project and use

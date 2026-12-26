@@ -19,6 +19,11 @@ versioning follows the scheme in
 
 ### Added
 
+- `languages/sh.md`, `languages/py.md`, `languages/js.md`, and
+  `languages/ts.md`: minimum linting and formatting tooling, namely
+  `shellcheck` for shell, `black`, `ruff`, and `mypy --strict` for
+  Python, and ESLint plus Prettier for JavaScript and TypeScript, with
+  `tsc --noEmit` for TypeScript.
 - `languages/sql.md`, `languages/groovy.md`, and
   `languages/terraform.md`: guidelines for SQL formatting, naming,
   migrations, and parameterized queries; declarative Jenkins pipelines,
