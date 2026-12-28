@@ -28,3 +28,13 @@ If a project's Ruby surface grows enough to warrant linting, adopt
 Rubocop with its default cop set as the starting point, then document any
 project-specific overrides in that project's own guideline file (not here,
 until the override is genuinely shared across more than one project).
+
+## Jekyll sites
+
+A Jekyll site keeps its configuration in `_config.yml` and its Ruby
+dependencies in the `Gemfile`, with `Gemfile.lock` committed so builds
+resolve the same gem versions. Keep templates, includes, and layouts in
+the directories Jekyll expects, and follow [html.md](html.md) for the
+markup and styles those templates produce. Build the site in CI with the
+pinned Ruby version and treat warnings about missing layouts or broken
+includes as failures.
