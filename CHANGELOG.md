@@ -19,6 +19,19 @@ versioning follows the scheme in
 
 ### Added
 
+- `skills/plan-gate/`, `skills/investigation-pipeline/`, and
+  `skills/sdd-tdd-workflow/`: the plan gate for V-cycle step 2, the
+  investigation pipeline that records a decision in `docs/decisions.md`,
+  and the general entry skill that routes a development activity to one
+  of the five composite pipelines. `skills/v-cycle-pipeline/SKILL.md`
+  now calls `plan-gate` at step 2. `skills/AGENTS.md` and
+  `skills/README.md` index the 18 skills.
+- `languages/kt.md`, `languages/tex.md`, `languages/html.md`,
+  `languages/docker.md`, and `languages/wrangler.md`: guidelines for
+  Kotlin, LaTeX, HTML and CSS, Docker, and Wrangler configuration.
+  `languages/rb.md` adds a short section on Jekyll sites.
+- `domains/simulation.md`: model assets, the simulator boundary, and
+  verification for MuJoCo and Gazebo. The README indexes the new guides.
 - `skills/`: modular, agent-installable consumer skills layer comprising
   11 atomic skills (`sdd-spec`, `tdd-cycle`, `branch-sync`, `verify-local`,
   `open-pr`, `review-diff`, `defensive-review`, `prose-review`,

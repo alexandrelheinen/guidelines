@@ -15,7 +15,7 @@ for what changed in each release.
   merged change to a running system.
 - **Language coding guidelines**: style and convention guides for Python,
   C++, C, Dart and Flutter, Node.js, SQL, Groovy, Terraform, Rust, Ruby,
-  and others as needed.
+  Kotlin, LaTeX, HTML and CSS, Docker, Wrangler, and others as needed.
 - **Issue and PR templates**: aligned with the SDD + TDD workflow.
 - **Toolkit arbitration**: which third-party agent packages the family
   installs, and which of these guidelines each one overrides.
@@ -86,13 +86,21 @@ editing. Dart and Flutter live in
 [`languages/sql.md`](languages/sql.md), Groovy and Jenkins pipelines in
 [`languages/groovy.md`](languages/groovy.md), and Terraform in
 [`languages/terraform.md`](languages/terraform.md), named after the tool.
+Kotlin lives in [`languages/kt.md`](languages/kt.md), LaTeX in
+[`languages/tex.md`](languages/tex.md), HTML and CSS in
+[`languages/html.md`](languages/html.md), Docker in
+[`languages/docker.md`](languages/docker.md), and Wrangler in
+[`languages/wrangler.md`](languages/wrangler.md). Ruby notes for Jekyll
+sites are in [`languages/rb.md`](languages/rb.md#jekyll-sites).
 
 The `domains/` folder holds practice specific to a problem domain rather
 than to a language: `robotics.md` for software that moves a machine,
 covering which safety standards apply, the element-out-of-context framing
 for a reusable library, input validation, the invariants worth asserting
 in a planner or a controller, and the boundary between what a library owns
-and what the integrating system owns.
+and what the integrating system owns. `simulation.md` covers MuJoCo and
+Gazebo model assets, the boundary between simulator and algorithm code,
+and simulation checks in CI.
 
 The `templates/` folder holds the issue and pull-request templates that
 follow the SDD and TDD workflow above: bug and feature issue templates
