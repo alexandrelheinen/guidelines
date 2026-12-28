@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open PR"
+  short_description: "Create atomic Conventional Commits and open a pull request with real evidence."
+  default_prompt: "Use $open-pr to commit the verified changes and open a pull request."

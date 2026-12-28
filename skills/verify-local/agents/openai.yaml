@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Local"
+  short_description: "Run the project validation script and capture real execution evidence."
+  default_prompt: "Use $verify-local to run the project's full local validation suite and record the output."

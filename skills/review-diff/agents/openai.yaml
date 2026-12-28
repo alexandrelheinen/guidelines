@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Diff"
+  short_description: "Review a diff independently for standards compliance and spec fidelity."
+  default_prompt: "Use $review-diff to audit this diff against project standards and its originating spec."

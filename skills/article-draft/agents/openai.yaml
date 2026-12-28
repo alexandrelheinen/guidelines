@@ -1,0 +1,4 @@
+interface:
+  display_name: "Article Draft"
+  short_description: "Plan, draft, and review a long-form article against editorial standards."
+  default_prompt: "Use $article-draft to outline, draft, and review this long-form article."

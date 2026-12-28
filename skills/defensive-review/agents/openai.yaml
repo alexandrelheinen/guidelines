@@ -1,0 +1,4 @@
+interface:
+  display_name: "Defensive Review"
+  short_description: "Audit numerical, control, and C1/C2 code against defensive programming rules."
+  default_prompt: "Use $defensive-review to audit this code against defensive programming and criticality rules."

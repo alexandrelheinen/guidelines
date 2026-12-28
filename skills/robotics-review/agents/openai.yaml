@@ -1,0 +1,4 @@
+interface:
+  display_name: "Robotics Review"
+  short_description: "Audit robotics and motion-control code against safety and domain invariants."
+  default_prompt: "Use $robotics-review to audit this robotics change against domain invariants."
