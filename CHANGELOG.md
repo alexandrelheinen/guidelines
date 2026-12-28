@@ -19,6 +19,17 @@ versioning follows the scheme in
 
 ### Added
 
+- `skills/`: modular, agent-installable consumer skills layer comprising
+  11 atomic skills (`sdd-spec`, `tdd-cycle`, `branch-sync`, `verify-local`,
+  `open-pr`, `review-diff`, `defensive-review`, `prose-review`,
+  `article-draft`, `release-delivery`, `robotics-review`), 4 composite
+  pipelines (`v-cycle-pipeline`, `bug-pipeline`, `spec-pipeline`,
+  `chore-pipeline`) with `agents/openai.yaml` Codex metadata, shared
+  reference pointer blocks under `skills/blocks/`, deterministic scripts
+  (`skills/scripts/prose-lint.sh`, `skills/scripts/check-links.sh`), a
+  dedicated [skills/README.md](skills/README.md), and an includable
+  submodule bridge at [skills/AGENTS.md](skills/AGENTS.md). Updated
+  `agents/skills.md` and `README.md` to document this layer.
 - `languages/sh.md`, `languages/py.md`, `languages/js.md`, and
   `languages/ts.md`: minimum linting and formatting tooling, namely
   `shellcheck` for shell, `black`, `ruff`, and `mypy --strict` for
