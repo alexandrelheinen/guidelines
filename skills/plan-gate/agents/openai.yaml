@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Gate"
+  short_description: "Draft the interfaces and test plan on the issue, then stop for Gate 2 approval."
+  default_prompt: "Use $plan-gate to draft the plan on the originating issue and stop for plan approval."

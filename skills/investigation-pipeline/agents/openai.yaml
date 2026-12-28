@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investigation Pipeline"
+  short_description: "Investigate options and record an ADR after the investigation plan is approved."
+  default_prompt: "Use $investigation-pipeline to plan this investigation and record its decision."
