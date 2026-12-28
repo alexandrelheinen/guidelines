@@ -19,6 +19,9 @@ for what changed in each release.
 - **Issue and PR templates**: aligned with the SDD + TDD workflow.
 - **Toolkit arbitration**: which third-party agent packages the family
   installs, and which of these guidelines each one overrides.
+- **Consumer skills**: modular, agent-installable procedural skills under
+  [skills/](skills/README.md) plus an includable submodule index at
+  [skills/AGENTS.md](skills/AGENTS.md).
 
 ## Usage
 
@@ -101,6 +104,13 @@ third-party agent packages the family installs, how each is pinned, and
 which of this library's rules a package overrides. A project installing a
 skillset or a plugin points there instead of settling the same conflict
 privately.
+
+The `skills/` folder holds the official consumer-skills layer: atomic
+and composite workflow skills (with `agents/openai.yaml` metadata),
+lightweight reference pointer blocks under `skills/blocks/`, deterministic
+local scripts under `skills/scripts/`, a dedicated guide in
+[skills/README.md](skills/README.md), and an includable submodule bridge in
+[skills/AGENTS.md](skills/AGENTS.md).
 
 File names across the repository are one word, or a language extension, by
 convention. See `style/naming.md` for how that convention itself is

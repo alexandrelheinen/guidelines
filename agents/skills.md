@@ -42,14 +42,19 @@ Conflict defaults, unless a local note says otherwise:
 - Known overlaps that need a family-wide decision go in
   [integrations/toolkits.md](../integrations/toolkits.md#arbitration).
 
-## Workflow commands stay in the project
+## Shared consumer skills vs. project commands
 
-Project-specific commands (for example a `/project-*` flow that opens a
-spec, runs validation, or prepares a PR) belong in the consuming
-repository. This library does not ship those commands, and a project
-must not copy another project's command text here in order to "share"
-it. Share process by linking to `workflow/*.md`; keep the invocation
-local.
+This library ships an optional, official consumer-skills layer under
+[skills/](../skills/README.md) (with an includable submodule index at
+[skills/AGENTS.md](../skills/AGENTS.md)). Every skill there is strictly
+procedural: it holds triggers, steps, and human gates, links back to the
+authoritative standards via relative paths, never duplicates standards
+prose, and never waives a human gate.
+
+Project-specific workflow commands (for example a `/project-*` flow wired
+to local build targets, deploy scripts, or private repositories) still
+belong in the consuming repository. A project must not copy its own
+project-local command text here in order to share it.
 
 ## Cursor and agent-neutral paths
 
