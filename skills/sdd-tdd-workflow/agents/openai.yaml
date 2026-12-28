@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDD and TDD Workflow"
+  short_description: "Classify a development task and route it to the matching SDD and TDD pipeline."
+  default_prompt: "Use $sdd-tdd-workflow to classify this task and route it to the right pipeline."
