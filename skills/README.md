@@ -11,7 +11,7 @@ deliverables) and links back to the authoritative prose in the repository root.
 |---|---|---|
 | 1. Always-active invariants | Rules that apply on every turn without waiting for a skill invocation: prose rules, naming, SDD/TDD gates, human-only merge, and no fabricated evidence | Consuming project's `AGENTS.md` / `CLAUDE.md` importing `@.guidelines/...` plus CI hooks |
 | 2. Atomic skills | Short, single-phase procedures reusable across workflows | `skills/<name>/SKILL.md` |
-| 3. Composite pipelines | Step tables chaining atomic skills with explicit human gates | `skills/*-pipeline/SKILL.md` |
+| 3. Composite pipelines | Step tables chaining atomic skills with explicit human gates, plus the general entry skill that routes a task to one of them | `skills/*-pipeline/SKILL.md` and `skills/sdd-tdd-workflow/SKILL.md` |
 | 4. Reference blocks and deterministic scripts | Lightweight pointer blocks and local shell checks that save tokens | `skills/blocks/` and `skills/scripts/` |
 
 Skills in this folder are strictly **consumer skills**. They point to
@@ -24,6 +24,14 @@ and they never waive a human review gate. See
 
 ## Catalog
 
+The catalog holds 18 skills: 11 atomic skills, 1 optional domain skill, 5 composite pipelines, and 1 general entry skill.
+
+### General entry skill
+
+| Skill | Use when | Routes to |
+|---|---|---|
+| [sdd-tdd-workflow](sdd-tdd-workflow/SKILL.md) | Starting any development activity before the pipeline is chosen | One of the five composite pipelines |
+
 ### Composite pipelines
 
 | Skill | Use when | Human gates |
@@ -31,6 +39,7 @@ and they never waive a human review gate. See
 | [v-cycle-pipeline](v-cycle-pipeline/SKILL.md) | Starting a new feature, architecture change, usage change, or new module | Spec, plan, code review and merge |
 | [bug-pipeline](bug-pipeline/SKILL.md) | Fixing a defect with a failing regression test first | Code review and merge |
 | [spec-pipeline](spec-pipeline/SKILL.md) | Landing a standalone specification or RFC before implementation | Spec approval and merge |
+| [investigation-pipeline](investigation-pipeline/SKILL.md) | Investigating options and recording a decision in `docs/decisions.md` | Plan approval, code review and merge |
 | [chore-pipeline](chore-pipeline/SKILL.md) | Running scoped maintenance, tooling, dependency, or documentation work | Code review and merge |
 
 ### Atomic skills
@@ -38,6 +47,7 @@ and they never waive a human review gate. See
 | Skill | Role | Primary standards |
 |---|---|---|
 | [sdd-spec](sdd-spec/SKILL.md) | Draft a specification with traceability ids | [workflow/sdd.md](../workflow/sdd.md), [templates/spec.md](../templates/spec.md) |
+| [plan-gate](plan-gate/SKILL.md) | Draft interfaces, seams, and the test plan on the issue, then stop for Gate 2 | [workflow/integration.md](../workflow/integration.md), [workflow/tdd.md](../workflow/tdd.md) |
 | [tdd-cycle](tdd-cycle/SKILL.md) | Implement test-first increments scaled to criticality | [workflow/tdd.md](../workflow/tdd.md), [workflow/criticality.md](../workflow/criticality.md) |
 | [branch-sync](branch-sync/SKILL.md) | Sync with `origin/main` and create or rebase a branch | [workflow/branching.md](../workflow/branching.md), [workflow/commits.md](../workflow/commits.md) |
 | [verify-local](verify-local/SKILL.md) | Run the project's single validation entrypoint and collect evidence | [workflow/integration.md](../workflow/integration.md), [workflow/delivery.md](../workflow/delivery.md) |
