@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Pipeline"
+  short_description: "Reproduce a bug with a failing regression test, fix it, verify, and open a PR."
+  default_prompt: "Use $bug-pipeline to reproduce, fix, and open a PR for this bug."
