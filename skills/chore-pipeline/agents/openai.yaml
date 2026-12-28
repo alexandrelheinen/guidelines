@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chore Pipeline"
+  short_description: "Apply a scoped maintenance change, verify locally, and open a PR."
+  default_prompt: "Use $chore-pipeline to execute and open a PR for this maintenance task."

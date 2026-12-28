@@ -1,0 +1,4 @@
+interface:
+  display_name: "V-Cycle Pipeline"
+  short_description: "Run the full six-step SDD + TDD V-cycle with all three human gates."
+  default_prompt: "Use $v-cycle-pipeline to run this feature through the full SDD and TDD V-cycle."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spec Pipeline"
+  short_description: "Draft, lint, and open a PR for a standalone specification awaiting Gate 1 approval."
+  default_prompt: "Use $spec-pipeline to draft, lint, and submit this specification for review."
