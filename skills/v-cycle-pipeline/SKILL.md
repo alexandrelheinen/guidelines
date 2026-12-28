@@ -13,7 +13,7 @@ Chain the atomic skills through the complete six-step V-cycle defined in [workfl
 |---|---|---|
 | 0. Sync | [branch-sync](../branch-sync/SKILL.md) | None |
 | 1. Document | [sdd-spec](../sdd-spec/SKILL.md) | **Gate 1 - Spec approval** |
-| 2. Architecture | Draft interfaces and test plan in the issue/spec | **Gate 2 - Plan approval** |
+| 2. Architecture | [plan-gate](../plan-gate/SKILL.md) | **Gate 2 - Plan approval** |
 | 3. Implement | [tdd-cycle](../tdd-cycle/SKILL.md) | None |
 | 4. Verify | [verify-local](../verify-local/SKILL.md) | None |
 | 5. PR & Review | [open-pr](../open-pr/SKILL.md), then [review-diff](../review-diff/SKILL.md) | **Gate 3 - Code review and merge** |
