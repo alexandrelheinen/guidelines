@@ -1,0 +1,4 @@
+interface:
+  display_name: "TDD Cycle"
+  short_description: "Implement approved behavior using red-green-refactor scaled to module criticality."
+  default_prompt: "Use $tdd-cycle to implement the approved acceptance criteria test-first."

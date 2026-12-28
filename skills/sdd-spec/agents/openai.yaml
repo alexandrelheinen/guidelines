@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDD Spec"
+  short_description: "Draft a testable specification with traceability ids before implementation."
+  default_prompt: "Use $sdd-spec to draft the specification and acceptance criteria for this change."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Branch Sync"
+  short_description: "Sync with origin/main and create or rebase a cleanly named branch."
+  default_prompt: "Use $branch-sync to sync with origin/main and prepare the working branch."

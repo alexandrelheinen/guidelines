@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Delivery"
+  short_description: "Prepare and verify a versioned release and deployment sequence."
+  default_prompt: "Use $release-delivery to prepare and verify this release."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prose Review"
+  short_description: "Lint typography and run the editorial self-review checklist on prose."
+  default_prompt: "Use $prose-review to lint and review this Markdown or prose draft."
